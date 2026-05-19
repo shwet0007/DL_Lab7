@@ -322,6 +322,12 @@ pip install tensorflow numpy pandas matplotlib seaborn scikit-learn jupyter
 
 Note: The first run may need an internet connection because MobileNetV2 downloads pre-trained ImageNet weights if they are not already cached.
 
+## Google Drive Folder
+
+Project files and related resources are available here:
+
+[DL Lab 7 Google Drive Folder](https://drive.google.com/drive/folders/1tq9TehV3p8IGtAUU-DI1CQSSOO3FO_5r)
+
 ## Key Concepts Learned
 
 - Image classification
